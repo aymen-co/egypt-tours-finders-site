@@ -498,3 +498,48 @@ blockquote footer {
     bottom: 300px;
   }
 }
+
+/* Inquiry form on the contact page, and API load errors */
+.inquiry {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 18px;
+  max-width: 720px;
+  margin-top: 16px;
+}
+.inquiry label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.inquiry input,
+.inquiry select,
+.inquiry textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #d6d6d6;
+  border-radius: 6px;
+  background: #fff;
+}
+.inquiry .wide-field,
+.inquiry .form-status {
+  grid-column: 1 / -1;
+}
+.inquiry .btn {
+  justify-self: start;
+  cursor: pointer;
+}
+.form-status.ok {
+  color: #1a7f37;
+}
+.form-status.bad,
+.load-error {
+  color: #b42318;
+}
+@media (max-width: 640px) {
+  .inquiry {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,7 +1,5 @@
-import { tours, moreTours } from '../data/tours.mjs';
 import { page } from '../templates/layout.mjs';
 import { searchBox } from '../components/search-box.mjs';
-import { tourCard } from '../components/tour-card.mjs';
 
 export const toursPage = () =>
   page(
@@ -15,9 +13,9 @@ export const toursPage = () =>
     <h4>Categories</h4>
     <label><input type="checkbox"> Day Tours</label><label><input type="checkbox"> Nile Cruise</label><label><input type="checkbox"> Tour Packages</label><label><input type="checkbox"> Transfer</label>
   </aside>
-  <div class="results"><div class="bar"><b>20 tours found</b>
+  <div class="results"><div class="bar"><b id="count"></b>
     <select id="sort"><option value="new">New tour</option><option value="lh">Price Low to High</option><option value="hl">Price High to Low</option><option value="az">Name a - z</option><option value="za">Name z - a</option></select></div>
-    <div class="grid two" id="list">${[...tours, ...moreTours].map(tourCard).join('')}</div>
+    <div class="grid two" id="list"></div>
   </div>
 </div>`,
   );

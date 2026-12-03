@@ -34,7 +34,7 @@ ${body}
   <p class="copy">${site.name}</p>
 </div></footer>
 <a class="wa" href="https://wa.me/20${site.phone.replace(/^0/, '')}">Contact us</a>
-<script src="main.js"></script>
+<script src="main.js" defer></script>
 </body>
 </html>`;
 
