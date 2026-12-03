@@ -6,7 +6,8 @@
   "scripts": {
     "build": "node src/build.mjs",
     "start": "node src/build.mjs && node src/server.mjs",
-    "serve": "node src/server.mjs"
+    "serve": "node src/server.mjs",
+    "format": "prettier --write \"src/**/*.{mjs,css,js}\" README.md"
   },
   "devDependencies": {
     "prettier": "^3.10.2"
