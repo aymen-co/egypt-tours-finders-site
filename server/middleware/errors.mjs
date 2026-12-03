@@ -2,7 +2,9 @@
 export const errorHandler = (error, req, res, next) => {
   if (res.headersSent) return next(error);
   if (error.type === 'entity.parse.failed') {
-    return res.status(400).json({ error: 'invalid_json', message: 'Request body is not valid JSON.' });
+    return res
+      .status(400)
+      .json({ error: 'invalid_json', message: 'Request body is not valid JSON.' });
   }
   if (error.type === 'entity.too.large') {
     return res.status(413).json({ error: 'too_large', message: 'Request body is too large.' });

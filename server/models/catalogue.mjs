@@ -1,8 +1,6 @@
 export const listDestinations = (db) =>
   db
-    .prepare(
-      'SELECT id, name, tour_count AS tourCount, image FROM destinations ORDER BY position',
-    )
+    .prepare('SELECT id, name, tour_count AS tourCount, image FROM destinations ORDER BY position')
     .all();
 
 export const listTestimonials = (db) =>

@@ -35,7 +35,8 @@ export const validateInquiry = (body, { today = new Date() } = {}) => {
   let tourId = null;
   if (input.tourId !== undefined && input.tourId !== null && input.tourId !== '') {
     tourId = Number(input.tourId);
-    if (!Number.isInteger(tourId) || tourId < 1) errors.tourId = 'tourId must be a positive integer.';
+    if (!Number.isInteger(tourId) || tourId < 1)
+      errors.tourId = 'tourId must be a positive integer.';
   }
 
   let travelDate = null;
