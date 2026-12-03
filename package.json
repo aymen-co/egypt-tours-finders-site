@@ -5,11 +5,19 @@
   "type": "module",
   "scripts": {
     "build": "node src/build.mjs",
-    "start": "node src/build.mjs && node src/server.mjs",
-    "serve": "node src/server.mjs",
-    "format": "prettier --write \"src/**/*.{mjs,css,js}\" README.md"
+    "start": "node src/build.mjs && node --env-file-if-exists=.env server/index.mjs",
+    "dev": "node --watch --env-file-if-exists=.env server/index.mjs",
+    "db:seed": "node --env-file-if-exists=.env server/db/reset.mjs",
+    "test": "node --test tests/",
+    "format": "prettier --write \"src/**/*.{mjs,css,js}\" \"server/**/*.mjs\" \"tests/**/*.mjs\" README.md"
   },
   "devDependencies": {
     "prettier": "^3.10.2"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
   }
 }
