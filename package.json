@@ -4,7 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs",
-    "start": "node build.mjs && node serve.mjs"
+    "build": "node src/build.mjs",
+    "start": "node src/build.mjs && node src/server.mjs",
+    "serve": "node src/server.mjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
   }
 }
